@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T20:46:11Z",
+  "generated_at": "2026-12-05T02:53:20Z",
   "collection_method": "Automated metadata and source-provided excerpt discovery; inclusion is not verification. Full copyrighted article text is not republished.",
   "errors": [],
   "count": 1166,
@@ -495,20 +495,6 @@
       "rights_note": "Full text is not republished unless reuse permission or an open licence is documented."
     },
     {
-      "source": "The Annapurna Express",
-      "date": "2026-11-27",
-      "title": "Nepal to declare 3,915 missing in Bhotekoshi flood dead - The Annapurna Express",
-      "summary": "Nepal to declare 3,915 missing in Bhotekoshi flood dead The Annapurna Express",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBzX0poT2VYR01oTnRNb1ZhaXVZWmR6czNtZFFDbEJSYktVYlVrdXY4SUxfbVhENURPelF3SW01enVRZVJrRGxFUnhOVVRnS2JWMnVtQmdoUQ?oc=5",
-      "kind": "News and reporting",
-      "record_id": "9f7e0b39aa984a0a",
-      "first_seen_at": "2026-11-27T12:10:48Z",
-      "retained_excerpt": "Nepal to declare 3,915 missing in Bhotekoshi flood dead The Annapurna Express",
-      "archive_lookup_url": "https://web.archive.org/web/*/https://news.google.com/rss/articles/CBMiV0FVX3lxTFBzX0poT2VYR01oTnRNb1ZhaXVZWmR6czNtZFFDbEJSYktVYlVrdXY4SUxfbVhENURPelF3SW01enVRZVJrRGxFUnhOVVRnS2JWMnVtQmdoUQ?oc=5",
-      "content_retention": "Metadata and source-provided excerpt retained",
-      "rights_note": "Full text is not republished unless reuse permission or an open licence is documented."
-    },
-    {
       "source": "Ekantipur",
       "date": "2026-11-26",
       "title": "Recommendation to Declare 3,915 People Missing in the Bhotekoshi Flood Dead - Ekantipur",
@@ -967,6 +953,20 @@
       "first_seen_at": "2026-11-30T22:29:05Z",
       "retained_excerpt": "UAE pledges $25M for post-disaster recovery, bringing total Bhotekoshi flood aid to $35M radionepalonline.com",
       "archive_lookup_url": "https://web.archive.org/web/*/https://news.google.com/rss/articles/CBMiZEFVX3lxTE15WkFrbngzRUk3MWtiY1FHdTZ2YUdVbHRnZ2VxZDNzUTRIcFpLQ09oVXdJbGlGb2t3SEZpYU5uMy1NMDExYkZfdC1EanFCM0N4WTBCUktrVjdrRDBoUWoyQmc4MGw?oc=5",
+      "content_retention": "Metadata and source-provided excerpt retained",
+      "rights_note": "Full text is not republished unless reuse permission or an open licence is documented."
+    },
+    {
+      "source": "The Annapurna Express",
+      "date": "2026-11-27",
+      "title": "Nepal to declare 3,915 missing in Bhotekoshi flood dead - The Annapurna Express",
+      "summary": "Nepal to declare 3,915 missing in Bhotekoshi flood dead The Annapurna Express",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBzX0poT2VYR01oTnRNb1ZhaXVZWmR6czNtZFFDbEJSYktVYlVrdXY4SUxfbVhENURPelF3SW01enVRZVJrRGxFUnhOVVRnS2JWMnVtQmdoUQ?oc=5",
+      "kind": "News and reporting",
+      "record_id": "9f7e0b39aa984a0a",
+      "first_seen_at": "2026-11-27T12:10:48Z",
+      "retained_excerpt": "Nepal to declare 3,915 missing in Bhotekoshi flood dead The Annapurna Express",
+      "archive_lookup_url": "https://web.archive.org/web/*/https://news.google.com/rss/articles/CBMiV0FVX3lxTFBzX0poT2VYR01oTnRNb1ZhaXVZWmR6czNtZFFDbEJSYktVYlVrdXY4SUxfbVhENURPelF3SW01enVRZVJrRGxFUnhOVVRnS2JWMnVtQmdoUQ?oc=5",
       "content_retention": "Metadata and source-provided excerpt retained",
       "rights_note": "Full text is not republished unless reuse permission or an open licence is documented."
     },
