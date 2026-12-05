@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-05T02:53:20Z",
+  "generated_at": "2026-12-05T11:52:05Z",
   "collection_method": "Automated metadata and source-provided excerpt discovery; inclusion is not verification. Full copyrighted article text is not republished.",
   "errors": [],
-  "count": 1166,
+  "count": 1167,
   "items": [
     {
       "source": "Ekantipur",
@@ -271,20 +271,6 @@
       "rights_note": "Full text is not republished unless reuse permission or an open licence is documented."
     },
     {
-      "source": "Ekantipur",
-      "date": "2026-12-01",
-      "title": "The Suryakunda Hydro project, which had been shut down after the Bhotekoshi flood, has resumed operations. - Ekantipur",
-      "summary": "The Suryakunda Hydro project, which had been shut down after the Bhotekoshi flood, has resumed operations. Ekantipur",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUUVLR255bTA4QjM3bnMwWDhLWHM5ZjhBRW9YQTNkRDdka0h5cDRuYmhDbmdQU2RFVURVSnI2VU04eXVBR2hBOUhqYmtxeWdLWDd6aVJ6aG4xMkd6dUd1am9tanYwWm13YjkzcU5Uc3NSNE1nMWpUemlwWWlxY09NVXpxdmFuTDl2RS1nTnZ2TzdqYURCc2I1ZDc2dXhMVHhXYzBQbl9BQXFLc0tvYzN1N0l3WHhTZWRXSDRJMk81YWxtXzVDOXNXNmxCVkc0UlluLWpuS2ZuRzdoek9vcXc?oc=5",
-      "kind": "News and reporting",
-      "record_id": "386cfd2c5e7b62c2",
-      "first_seen_at": "2026-12-02T15:05:02Z",
-      "retained_excerpt": "The Suryakunda Hydro project, which had been shut down after the Bhotekoshi flood, has resumed operations. Ekantipur",
-      "archive_lookup_url": "https://web.archive.org/web/*/https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUUVLR255bTA4QjM3bnMwWDhLWHM5ZjhBRW9YQTNkRDdka0h5cDRuYmhDbmdQU2RFVURVSnI2VU04eXVBR2hBOUhqYmtxeWdLWDd6aVJ6aG4xMkd6dUd1am9tanYwWm13YjkzcU5Uc3NSNE1nMWpUemlwWWlxY09NVXpxdmFuTDl2RS1nTnZ2TzdqYURCc2I1ZDc2dXhMVHhXYzBQbl9BQXFLc0tvYzN1N0l3WHhTZWRXSDRJMk81YWxtXzVDOXNXNmxCVkc0UlluLWpuS2ZuRzdoek9vcXc?oc=5",
-      "content_retention": "Metadata and source-provided excerpt retained",
-      "rights_note": "Full text is not republished unless reuse permission or an open licence is documented."
-    },
-    {
       "source": "Hamro Patro",
       "date": "2026-12-01",
       "title": "Govt offers up to Rs 800,000 in housing grants to Bhotekoshi flood victims - Hamro Patro",
@@ -359,26 +345,12 @@
       "date": "2026-11-30",
       "title": "Bhotekoshi flood-affected people still staying in riverbank and temporary shelters - The Rising Nepal",
       "summary": "Bhotekoshi flood-affected people still staying in riverbank and temporary shelters The Rising Nepal",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB0ZFY4aFZJb0duOWZnamZpZ1VPQ0xLaXU3aVhnLWdrMzFPOEV0WHoyalZoNmhYaTRxRjZhUmUyYktuZzZPTkpBMDh2WFdNNXVuOW9jbk5R?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ZOTVJQXpqTG1JeUxoRzZXN25iWXVlVFhER2NucXZob29hQkhoOFp4aFFvaHNQeHBEU0wtZDZteFNpZk1sQlBXMDVoTnllTXdI?oc=5",
       "kind": "News and reporting",
-      "record_id": "2c8c09eefb1f8652",
-      "first_seen_at": "2026-11-30T22:29:05Z",
+      "record_id": "ab74b20adedbac43",
+      "first_seen_at": "2026-12-05T11:52:05Z",
       "retained_excerpt": "Bhotekoshi flood-affected people still staying in riverbank and temporary shelters The Rising Nepal",
-      "archive_lookup_url": "https://web.archive.org/web/*/https://news.google.com/rss/articles/CBMiVkFVX3lxTFB0ZFY4aFZJb0duOWZnamZpZ1VPQ0xLaXU3aVhnLWdrMzFPOEV0WHoyalZoNmhYaTRxRjZhUmUyYktuZzZPTkpBMDh2WFdNNXVuOW9jbk5R?oc=5",
-      "content_retention": "Metadata and source-provided excerpt retained",
-      "rights_note": "Full text is not republished unless reuse permission or an open licence is documented."
-    },
-    {
-      "source": "Ratopati",
-      "date": "2026-11-30",
-      "title": "Rasuwa Flood Victims' Death Declaration Delayed Due to Legal Ambiguity - Ratopati",
-      "summary": "Rasuwa Flood Victims' Death Declaration Delayed Due to Legal Ambiguity Ratopati",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWjRqNWpKbU5UWkdickQtOFNmNmFmbXlnbk1fUXNtZ0cwQjFyZ0kxYlVBTzhQWHhfU0FZVGxuS3g0MWhhWUFBVV93eDRfMVJ2bjNNUVhIVUs0Qi1CdEd5Ni1ZZ29pRjJYMzRIT2tJMHQ3U2RfUDBCbGFUSjd3enVodFlBUUxQenpTWWVfbnozbTdySEN3M3VwQ2xiNVM0enRnM3JaM0JLZ05jcDdTV25Db1V0WVh5cTc5NTByTjJDLV81SHVfVFFEbER6RzY?oc=5",
-      "kind": "News and reporting",
-      "record_id": "5415a0424a1dfbc2",
-      "first_seen_at": "2026-11-30T22:29:05Z",
-      "retained_excerpt": "Rasuwa Flood Victims' Death Declaration Delayed Due to Legal Ambiguity Ratopati",
-      "archive_lookup_url": "https://web.archive.org/web/*/https://news.google.com/rss/articles/CBMizAFBVV95cUxQWjRqNWpKbU5UWkdickQtOFNmNmFmbXlnbk1fUXNtZ0cwQjFyZ0kxYlVBTzhQWHhfU0FZVGxuS3g0MWhhWUFBVV93eDRfMVJ2bjNNUVhIVUs0Qi1CdEd5Ni1ZZ29pRjJYMzRIT2tJMHQ3U2RfUDBCbGFUSjd3enVodFlBUUxQenpTWWVfbnozbTdySEN3M3VwQ2xiNVM0enRnM3JaM0JLZ05jcDdTV25Db1V0WVh5cTc5NTByTjJDLV81SHVfVFFEbER6RzY?oc=5",
+      "archive_lookup_url": "https://web.archive.org/web/*/https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ZOTVJQXpqTG1JeUxoRzZXN25iWXVlVFhER2NucXZob29hQkhoOFp4aFFvaHNQeHBEU0wtZDZteFNpZk1sQlBXMDVoTnllTXdI?oc=5",
       "content_retention": "Metadata and source-provided excerpt retained",
       "rights_note": "Full text is not republished unless reuse permission or an open licence is documented."
     },
@@ -397,34 +369,6 @@
       "rights_note": "Full text is not republished unless reuse permission or an open licence is documented."
     },
     {
-      "source": "Hamro Patro",
-      "date": "2026-11-30",
-      "title": "Rasuwa Flood Victims' Death Declaration Delayed Due to Legal Ambiguity - Hamro Patro",
-      "summary": "Rasuwa Flood Victims' Death Declaration Delayed Due to Legal Ambiguity Hamro Patro",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSTdhazZnd0F6Skk4bXJBOVNJbWc0bEpGZVlON05YZDJTek53ZTBiRW44dHZXLTRsN0Q1aVJIQWZ0YWF1Z1BsaGZ2N2RLX2FkODR1c1ZVUk5kaGtERFVzSExaajI4Z09VZXhwUFM2LVdLVHBkMU55UHY0Wnp2VktxWTNyZXNDa3p1d282c0hHY3RPdm9RNVVxdGZDSXdqMm5temhlVVZvN0VrZHlXMVNFZy1fTVBIN0lPMDdPQUg3LTBJVGRTaEhDU0I0UQ?oc=5",
-      "kind": "News and reporting",
-      "record_id": "fc3134813a9ffdf9",
-      "first_seen_at": "2026-11-30T22:29:05Z",
-      "retained_excerpt": "Rasuwa Flood Victims' Death Declaration Delayed Due to Legal Ambiguity Hamro Patro",
-      "archive_lookup_url": "https://web.archive.org/web/*/https://news.google.com/rss/articles/CBMiywFBVV95cUxOSTdhazZnd0F6Skk4bXJBOVNJbWc0bEpGZVlON05YZDJTek53ZTBiRW44dHZXLTRsN0Q1aVJIQWZ0YWF1Z1BsaGZ2N2RLX2FkODR1c1ZVUk5kaGtERFVzSExaajI4Z09VZXhwUFM2LVdLVHBkMU55UHY0Wnp2VktxWTNyZXNDa3p1d282c0hHY3RPdm9RNVVxdGZDSXdqMm5temhlVVZvN0VrZHlXMVNFZy1fTVBIN0lPMDdPQUg3LTBJVGRTaEhDU0I0UQ?oc=5",
-      "content_retention": "Metadata and source-provided excerpt retained",
-      "rights_note": "Full text is not republished unless reuse permission or an open licence is documented."
-    },
-    {
-      "source": "OnlineKhabar English News",
-      "date": "2026-11-30",
-      "title": "Fees waived for copies of Class 10 marksheets for Bhotekoshi flood-affected students - OnlineKhabar English News",
-      "summary": "Fees waived for copies of Class 10 marksheets for Bhotekoshi flood-affected students OnlineKhabar English News",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9EYTZKZjRIZE5PUGQ0SWJKRlZJTHRKMWd3NW1wanV6UzJvbWhGTm9uX3N3aFN6ZlVWVHdzMDhYdWpKcm9KZVB1ZTktRGp5bWI4UEJlUUFMS1p0cUtibTVmc0F1TzRBSEpIZnZmMEdEb2NMYWN6Z0lFbw?oc=5",
-      "kind": "News and reporting",
-      "record_id": "da00d6f16dd4f141",
-      "first_seen_at": "2026-11-30T08:12:15Z",
-      "retained_excerpt": "Fees waived for copies of Class 10 marksheets for Bhotekoshi flood-affected students OnlineKhabar English News",
-      "archive_lookup_url": "https://web.archive.org/web/*/https://news.google.com/rss/articles/CBMieEFVX3lxTE9EYTZKZjRIZE5PUGQ0SWJKRlZJTHRKMWd3NW1wanV6UzJvbWhGTm9uX3N3aFN6ZlVWVHdzMDhYdWpKcm9KZVB1ZTktRGp5bWI4UEJlUUFMS1p0cUtibTVmc0F1TzRBSEpIZnZmMEdEb2NMYWN6Z0lFbw?oc=5",
-      "content_retention": "Metadata and source-provided excerpt retained",
-      "rights_note": "Full text is not republished unless reuse permission or an open licence is documented."
-    },
-    {
       "source": "The Kathmandu Post",
       "date": "2026-11-29",
       "title": "Three months after Bhotekoshi flood, Rasuwa remains cut off by road - The Kathmandu Post",
@@ -435,20 +379,6 @@
       "first_seen_at": "2026-11-29T07:20:29Z",
       "retained_excerpt": "Three months after Bhotekoshi flood, Rasuwa remains cut off by road The Kathmandu Post",
       "archive_lookup_url": "https://web.archive.org/web/*/https://news.google.com/rss/articles/CBMisgFBVV95cUxPYzJ1OFdjSnh6MEViM015U3J4bjBiQkEwMHJDXzBKNi13TkQwRThDdThwc25sMlJZaUIxbjFCMXFBY0ZRXzFVTjl2cjhKcHVlWnVEdzBBbFdySWhJVEdTdXh4S0VSTjNSNUNPdEV6b2VWdE1PTXBoRjlES1dsU2FvWkJJWElUZ2FDUHJPUjdHcWU3cDE3QXZsekFZTXlWSC12a2d2UlRSalpaTzRVbmRxMkZn?oc=5",
-      "content_retention": "Metadata and source-provided excerpt retained",
-      "rights_note": "Full text is not republished unless reuse permission or an open licence is documented."
-    },
-    {
-      "source": "Ekantipur",
-      "date": "2026-11-28",
-      "title": "Recommendation to Declare Those Missing in the Bhotekoshi Flood Dead - Ekantipur",
-      "summary": "Recommendation to Declare Those Missing in the Bhotekoshi Flood Dead Ekantipur",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORVF5Qm02Y1VIR0QyQkI3U2VtSE1SNjdzak5ORUUzRlotSDFfRm0wcUN1MnpqYVc2ckM3c09EeG1PTV84QVBORE9tQzJ3akVoZTZEaFI0WDZxMDJLOFRrQ1NwNHR1Y3RoX2JoWkFMallGTVB1clVwRTVpcWF2cDFRcFFuSjJBcjNEbjVyRWtkc0k5T24xd2d2YkVTYXNicTlIZnZDajlDaHFkRVc0MHpUcmluV0E5UmNLbnc?oc=5",
-      "kind": "News and reporting",
-      "record_id": "53d02cada3a0f5dd",
-      "first_seen_at": "2026-11-28T23:38:35Z",
-      "retained_excerpt": "Recommendation to Declare Those Missing in the Bhotekoshi Flood Dead Ekantipur",
-      "archive_lookup_url": "https://web.archive.org/web/*/https://news.google.com/rss/articles/CBMiugFBVV95cUxORVF5Qm02Y1VIR0QyQkI3U2VtSE1SNjdzak5ORUUzRlotSDFfRm0wcUN1MnpqYVc2ckM3c09EeG1PTV84QVBORE9tQzJ3akVoZTZEaFI0WDZxMDJLOFRrQ1NwNHR1Y3RoX2JoWkFMallGTVB1clVwRTVpcWF2cDFRcFFuSjJBcjNEbjVyRWtkc0k5T24xd2d2YkVTYXNicTlIZnZDajlDaHFkRVc0MHpUcmluV0E5UmNLbnc?oc=5",
       "content_retention": "Metadata and source-provided excerpt retained",
       "rights_note": "Full text is not republished unless reuse permission or an open licence is documented."
     },
@@ -481,20 +411,6 @@
       "rights_note": "Full text is not republished unless reuse permission or an open licence is documented."
     },
     {
-      "source": "OnlineKhabar English News",
-      "date": "2026-11-27",
-      "title": "DNA matches offer hope to Rasuwa flood victims’ families, but body identification remains incomplete - OnlineKhabar English News",
-      "summary": "DNA matches offer hope to Rasuwa flood victims’ families, but body identification remains incomplete OnlineKhabar English News",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMklpU0tuMzlEZXJfVTlqajFVcnUzaTgtNE9GS1REZ1JTSkVBS2dLZENPTVFKRDdBQVRlTUhwclZUUGd3UWxacmlkai1KanJxV1VhMTNMcEpQbFJCWGhWVlJvcVByVkNzZF9Jb1FNNkJMQ2Y3elBoS3pERFJnNEx2QUlGMDhLYnVt?oc=5",
-      "kind": "News and reporting",
-      "record_id": "2b38d1d99852dd7f",
-      "first_seen_at": "2026-11-27T12:10:48Z",
-      "retained_excerpt": "DNA matches offer hope to Rasuwa flood victims’ families, but body identification remains incomplete OnlineKhabar English News",
-      "archive_lookup_url": "https://web.archive.org/web/*/https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMklpU0tuMzlEZXJfVTlqajFVcnUzaTgtNE9GS1REZ1JTSkVBS2dLZENPTVFKRDdBQVRlTUhwclZUUGd3UWxacmlkai1KanJxV1VhMTNMcEpQbFJCWGhWVlJvcVByVkNzZF9Jb1FNNkJMQ2Y3elBoS3pERFJnNEx2QUlGMDhLYnVt?oc=5",
-      "content_retention": "Metadata and source-provided excerpt retained",
-      "rights_note": "Full text is not republished unless reuse permission or an open licence is documented."
-    },
-    {
       "source": "Ekantipur",
       "date": "2026-11-26",
       "title": "Recommendation to Declare 3,915 People Missing in the Bhotekoshi Flood Dead - Ekantipur",
@@ -523,6 +439,20 @@
       "rights_note": "Full text is not republished unless reuse permission or an open licence is documented."
     },
     {
+      "source": "Ratopati",
+      "date": "2026-11-25",
+      "title": "Private Sector Seeks Policy Facilitation for Hydropower Reconstruction After Bhote Koshi Flood - Ratopati",
+      "summary": "Private Sector Seeks Policy Facilitation for Hydropower Reconstruction After Bhote Koshi Flood Ratopati",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOTThBTVplUDUybDQxZkJ2RjRQelpubmtOV2FGR0FBSnp1V1JCUXVBM1FQd0k2WUlrZkt0M05YVVlEalp4ZEh0Q2VBX2ZUTmhmZElKZURJZFJNR0FVRnBXQUdiM3NzUDFyT1kyYVlpcUQ0cGN6dVRjYWl4WjJlSDRTd2Zqb2tWMG1sTkJnWXlVVE1hOG13elVROVA5am01djRJNHVLTVIyT0YySHJpM010aXluX3ZvY1lONTBOdERObUszUTVwcWYwMmt2RGM0bWhZSVlMcEpubXpRaHNrZndPOVRTS212SVNv?oc=5",
+      "kind": "News and reporting",
+      "record_id": "2e3a05d624977ffe",
+      "first_seen_at": "2026-11-25T08:27:10Z",
+      "retained_excerpt": "Private Sector Seeks Policy Facilitation for Hydropower Reconstruction After Bhote Koshi Flood Ratopati",
+      "archive_lookup_url": "https://web.archive.org/web/*/https://news.google.com/rss/articles/CBMi6AFBVV95cUxOTThBTVplUDUybDQxZkJ2RjRQelpubmtOV2FGR0FBSnp1V1JCUXVBM1FQd0k2WUlrZkt0M05YVVlEalp4ZEh0Q2VBX2ZUTmhmZElKZURJZFJNR0FVRnBXQUdiM3NzUDFyT1kyYVlpcUQ0cGN6dVRjYWl4WjJlSDRTd2Zqb2tWMG1sTkJnWXlVVE1hOG13elVROVA5am01djRJNHVLTVIyT0YySHJpM010aXluX3ZvY1lONTBOdERObUszUTVwcWYwMmt2RGM0bWhZSVlMcEpubXpRaHNrZndPOVRTS212SVNv?oc=5",
+      "content_retention": "Metadata and source-provided excerpt retained",
+      "rights_note": "Full text is not republished unless reuse permission or an open licence is documented."
+    },
+    {
       "source": "ReliefWeb",
       "date": "2026-11-24",
       "title": "Nepal: Rasuwa Flood Situation Report No. 13 (As of 20 November 2026) - ReliefWeb",
@@ -533,6 +463,20 @@
       "first_seen_at": "2026-11-24T13:38:10Z",
       "retained_excerpt": "Nepal: Rasuwa Flood Situation Report No. 13 (As of 20 November 2026) ReliefWeb",
       "archive_lookup_url": "https://web.archive.org/web/*/https://news.google.com/rss/articles/CBMimAFBVV95cUxOSE4xaUdKY0UyUmx3VUpMLUFFZWVRMkhnR2txalVUV1ZpNF9MZm5xX0xFN1hycFRYTFFNeFZlSTRoVnVNVXg1VVEwaHl6ZGNDUjk5ck03TldISXNaSzBfa1hnM2twNl9mSmt6WThIeDJXcm5lUUh2NklEY2dUMGJKQU9vY3d1V2J2RmFKVExTclg0aFRkNFUzWA?oc=5",
+      "content_retention": "Metadata and source-provided excerpt retained",
+      "rights_note": "Full text is not republished unless reuse permission or an open licence is documented."
+    },
+    {
+      "source": "Ratopati",
+      "date": "2026-11-23",
+      "title": "Bhote Koshi Flood Victims Lament Government Neglect 40 Days Later - Ratopati",
+      "summary": "Bhote Koshi Flood Victims Lament Government Neglect 40 Days Later Ratopati",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNUg1Y2w4NWhuOElYakh0ZDViaGd3V2VEeXJyOXQteE1iejdIdy1XQno3QlVkaTVIUk1ocU1zX3Y2M0RqM1VXSW5wVmhOSW5NQl9xazFWQlctSVpKRDE4ZFJvcHpkUndmUmZEenZIb0Vvdy1OWDN2RDQ0YVpnWVNZVGpyTnI2V1hjZzhTb2E1ZGVCam9RdEcyanlkSEdNX1RhNmptdy1yOG85aHk1TXlVVVNhM0kzeDVQUC14NlRObGZRUQ?oc=5",
+      "kind": "News and reporting",
+      "record_id": "ead0ab018856c3cb",
+      "first_seen_at": "2026-10-05T22:00:24Z",
+      "retained_excerpt": "Bhote Koshi Flood Victims Lament Government Neglect 40 Days Later Ratopati",
+      "archive_lookup_url": "https://web.archive.org/web/*/https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNUg1Y2w4NWhuOElYakh0ZDViaGd3V2VEeXJyOXQteE1iejdIdy1XQno3QlVkaTVIUk1ocU1zX3Y2M0RqM1VXSW5wVmhOSW5NQl9xazFWQlctSVpKRDE4ZFJvcHpkUndmUmZEenZIb0Vvdy1OWDN2RDQ0YVpnWVNZVGpyTnI2V1hjZzhTb2E1ZGVCam9RdEcyanlkSEdNX1RhNmptdy1yOG85aHk1TXlVVVNhM0kzeDVQUC14NlRObGZRUQ?oc=5",
       "content_retention": "Metadata and source-provided excerpt retained",
       "rights_note": "Full text is not republished unless reuse permission or an open licence is documented."
     },
@@ -859,20 +803,6 @@
       "rights_note": "Full text is not republished unless reuse permission or an open licence is documented."
     },
     {
-      "source": "Ratopati",
-      "date": "2026-11-06",
-      "title": "Rupak Sapkota Discusses Bhote Koshi Flood, Nepal-China Relations - Ratopati",
-      "summary": "Rupak Sapkota Discusses Bhote Koshi Flood, Nepal-China Relations Ratopati",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9odDJ1OXRieS1QNUNlR1JyWnV1Wm8tV1NoSXI0QnR3eEpjenZyV0o0RDdUNGx5OFlOdEJYU21wckNway14ek54QmhlMi1KeHJqaTYtZkNn?oc=5",
-      "kind": "News and reporting",
-      "record_id": "867064fac3d4fbdf",
-      "first_seen_at": "2026-10-27T15:19:53Z",
-      "retained_excerpt": "Rupak Sapkota Discusses Bhote Koshi Flood, Nepal-China Relations Ratopati",
-      "archive_lookup_url": "https://web.archive.org/web/*/https://news.google.com/rss/articles/CBMiVkFVX3lxTE9odDJ1OXRieS1QNUNlR1JyWnV1Wm8tV1NoSXI0QnR3eEpjenZyV0o0RDdUNGx5OFlOdEJYU21wckNway14ek54QmhlMi1KeHJqaTYtZkNn?oc=5",
-      "content_retention": "Metadata and source-provided excerpt retained",
-      "rights_note": "Full text is not republished unless reuse permission or an open licence is documented."
-    },
-    {
       "source": "Ekantipur",
       "date": "2026-11-06",
       "title": "The Bhotekoshi flood increased poverty in the affected local government area from 12 to 15 percentage points. - Ekantipur",
@@ -901,6 +831,20 @@
       "rights_note": "Full text is not republished unless reuse permission or an open licence is documented."
     },
     {
+      "source": "Ekantipur",
+      "date": "2026-12-01",
+      "title": "The Suryakunda Hydro project, which had been shut down after the Bhotekoshi flood, has resumed operations. - Ekantipur",
+      "summary": "The Suryakunda Hydro project, which had been shut down after the Bhotekoshi flood, has resumed operations. Ekantipur",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUUVLR255bTA4QjM3bnMwWDhLWHM5ZjhBRW9YQTNkRDdka0h5cDRuYmhDbmdQU2RFVURVSnI2VU04eXVBR2hBOUhqYmtxeWdLWDd6aVJ6aG4xMkd6dUd1am9tanYwWm13YjkzcU5Uc3NSNE1nMWpUemlwWWlxY09NVXpxdmFuTDl2RS1nTnZ2TzdqYURCc2I1ZDc2dXhMVHhXYzBQbl9BQXFLc0tvYzN1N0l3WHhTZWRXSDRJMk81YWxtXzVDOXNXNmxCVkc0UlluLWpuS2ZuRzdoek9vcXc?oc=5",
+      "kind": "News and reporting",
+      "record_id": "386cfd2c5e7b62c2",
+      "first_seen_at": "2026-12-02T15:05:02Z",
+      "retained_excerpt": "The Suryakunda Hydro project, which had been shut down after the Bhotekoshi flood, has resumed operations. Ekantipur",
+      "archive_lookup_url": "https://web.archive.org/web/*/https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUUVLR255bTA4QjM3bnMwWDhLWHM5ZjhBRW9YQTNkRDdka0h5cDRuYmhDbmdQU2RFVURVSnI2VU04eXVBR2hBOUhqYmtxeWdLWDd6aVJ6aG4xMkd6dUd1am9tanYwWm13YjkzcU5Uc3NSNE1nMWpUemlwWWlxY09NVXpxdmFuTDl2RS1nTnZ2TzdqYURCc2I1ZDc2dXhMVHhXYzBQbl9BQXFLc0tvYzN1N0l3WHhTZWRXSDRJMk81YWxtXzVDOXNXNmxCVkc0UlluLWpuS2ZuRzdoek9vcXc?oc=5",
+      "content_retention": "Metadata and source-provided excerpt retained",
+      "rights_note": "Full text is not republished unless reuse permission or an open licence is documented."
+    },
+    {
       "source": "myRepublica",
       "date": "2026-12-01",
       "title": "Govt offers up to Rs 800,000 in housing grants to Bhotekoshi flood victims - myRepublica",
@@ -916,6 +860,62 @@
     },
     {
       "source": "The Rising Nepal",
+      "date": "2026-11-30",
+      "title": "Bhotekoshi flood-affected people still staying in riverbank and temporary shelters - The Rising Nepal",
+      "summary": "Bhotekoshi flood-affected people still staying in riverbank and temporary shelters The Rising Nepal",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB0ZFY4aFZJb0duOWZnamZpZ1VPQ0xLaXU3aVhnLWdrMzFPOEV0WHoyalZoNmhYaTRxRjZhUmUyYktuZzZPTkpBMDh2WFdNNXVuOW9jbk5R?oc=5",
+      "kind": "News and reporting",
+      "record_id": "2c8c09eefb1f8652",
+      "first_seen_at": "2026-11-30T22:29:05Z",
+      "retained_excerpt": "Bhotekoshi flood-affected people still staying in riverbank and temporary shelters The Rising Nepal",
+      "archive_lookup_url": "https://web.archive.org/web/*/https://news.google.com/rss/articles/CBMiVkFVX3lxTFB0ZFY4aFZJb0duOWZnamZpZ1VPQ0xLaXU3aVhnLWdrMzFPOEV0WHoyalZoNmhYaTRxRjZhUmUyYktuZzZPTkpBMDh2WFdNNXVuOW9jbk5R?oc=5",
+      "content_retention": "Metadata and source-provided excerpt retained",
+      "rights_note": "Full text is not republished unless reuse permission or an open licence is documented."
+    },
+    {
+      "source": "Ratopati",
+      "date": "2026-11-30",
+      "title": "Rasuwa Flood Victims' Death Declaration Delayed Due to Legal Ambiguity - Ratopati",
+      "summary": "Rasuwa Flood Victims' Death Declaration Delayed Due to Legal Ambiguity Ratopati",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWjRqNWpKbU5UWkdickQtOFNmNmFmbXlnbk1fUXNtZ0cwQjFyZ0kxYlVBTzhQWHhfU0FZVGxuS3g0MWhhWUFBVV93eDRfMVJ2bjNNUVhIVUs0Qi1CdEd5Ni1ZZ29pRjJYMzRIT2tJMHQ3U2RfUDBCbGFUSjd3enVodFlBUUxQenpTWWVfbnozbTdySEN3M3VwQ2xiNVM0enRnM3JaM0JLZ05jcDdTV25Db1V0WVh5cTc5NTByTjJDLV81SHVfVFFEbER6RzY?oc=5",
+      "kind": "News and reporting",
+      "record_id": "5415a0424a1dfbc2",
+      "first_seen_at": "2026-11-30T22:29:05Z",
+      "retained_excerpt": "Rasuwa Flood Victims' Death Declaration Delayed Due to Legal Ambiguity Ratopati",
+      "archive_lookup_url": "https://web.archive.org/web/*/https://news.google.com/rss/articles/CBMizAFBVV95cUxQWjRqNWpKbU5UWkdickQtOFNmNmFmbXlnbk1fUXNtZ0cwQjFyZ0kxYlVBTzhQWHhfU0FZVGxuS3g0MWhhWUFBVV93eDRfMVJ2bjNNUVhIVUs0Qi1CdEd5Ni1ZZ29pRjJYMzRIT2tJMHQ3U2RfUDBCbGFUSjd3enVodFlBUUxQenpTWWVfbnozbTdySEN3M3VwQ2xiNVM0enRnM3JaM0JLZ05jcDdTV25Db1V0WVh5cTc5NTByTjJDLV81SHVfVFFEbER6RzY?oc=5",
+      "content_retention": "Metadata and source-provided excerpt retained",
+      "rights_note": "Full text is not republished unless reuse permission or an open licence is documented."
+    },
+    {
+      "source": "Hamro Patro",
+      "date": "2026-11-30",
+      "title": "Rasuwa Flood Victims' Death Declaration Delayed Due to Legal Ambiguity - Hamro Patro",
+      "summary": "Rasuwa Flood Victims' Death Declaration Delayed Due to Legal Ambiguity Hamro Patro",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSTdhazZnd0F6Skk4bXJBOVNJbWc0bEpGZVlON05YZDJTek53ZTBiRW44dHZXLTRsN0Q1aVJIQWZ0YWF1Z1BsaGZ2N2RLX2FkODR1c1ZVUk5kaGtERFVzSExaajI4Z09VZXhwUFM2LVdLVHBkMU55UHY0Wnp2VktxWTNyZXNDa3p1d282c0hHY3RPdm9RNVVxdGZDSXdqMm5temhlVVZvN0VrZHlXMVNFZy1fTVBIN0lPMDdPQUg3LTBJVGRTaEhDU0I0UQ?oc=5",
+      "kind": "News and reporting",
+      "record_id": "fc3134813a9ffdf9",
+      "first_seen_at": "2026-11-30T22:29:05Z",
+      "retained_excerpt": "Rasuwa Flood Victims' Death Declaration Delayed Due to Legal Ambiguity Hamro Patro",
+      "archive_lookup_url": "https://web.archive.org/web/*/https://news.google.com/rss/articles/CBMiywFBVV95cUxOSTdhazZnd0F6Skk4bXJBOVNJbWc0bEpGZVlON05YZDJTek53ZTBiRW44dHZXLTRsN0Q1aVJIQWZ0YWF1Z1BsaGZ2N2RLX2FkODR1c1ZVUk5kaGtERFVzSExaajI4Z09VZXhwUFM2LVdLVHBkMU55UHY0Wnp2VktxWTNyZXNDa3p1d282c0hHY3RPdm9RNVVxdGZDSXdqMm5temhlVVZvN0VrZHlXMVNFZy1fTVBIN0lPMDdPQUg3LTBJVGRTaEhDU0I0UQ?oc=5",
+      "content_retention": "Metadata and source-provided excerpt retained",
+      "rights_note": "Full text is not republished unless reuse permission or an open licence is documented."
+    },
+    {
+      "source": "OnlineKhabar English News",
+      "date": "2026-11-30",
+      "title": "Fees waived for copies of Class 10 marksheets for Bhotekoshi flood-affected students - OnlineKhabar English News",
+      "summary": "Fees waived for copies of Class 10 marksheets for Bhotekoshi flood-affected students OnlineKhabar English News",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9EYTZKZjRIZE5PUGQ0SWJKRlZJTHRKMWd3NW1wanV6UzJvbWhGTm9uX3N3aFN6ZlVWVHdzMDhYdWpKcm9KZVB1ZTktRGp5bWI4UEJlUUFMS1p0cUtibTVmc0F1TzRBSEpIZnZmMEdEb2NMYWN6Z0lFbw?oc=5",
+      "kind": "News and reporting",
+      "record_id": "da00d6f16dd4f141",
+      "first_seen_at": "2026-11-30T08:12:15Z",
+      "retained_excerpt": "Fees waived for copies of Class 10 marksheets for Bhotekoshi flood-affected students OnlineKhabar English News",
+      "archive_lookup_url": "https://web.archive.org/web/*/https://news.google.com/rss/articles/CBMieEFVX3lxTE9EYTZKZjRIZE5PUGQ0SWJKRlZJTHRKMWd3NW1wanV6UzJvbWhGTm9uX3N3aFN6ZlVWVHdzMDhYdWpKcm9KZVB1ZTktRGp5bWI4UEJlUUFMS1p0cUtibTVmc0F1TzRBSEpIZnZmMEdEb2NMYWN6Z0lFbw?oc=5",
+      "content_retention": "Metadata and source-provided excerpt retained",
+      "rights_note": "Full text is not republished unless reuse permission or an open licence is documented."
+    },
+    {
+      "source": "The Rising Nepal",
       "date": "2026-11-29",
       "title": "Nearly 100 days on, Bhotekoshi flood survivors struggle for shelter, support - The Rising Nepal",
       "summary": "Nearly 100 days on, Bhotekoshi flood survivors struggle for shelter, support The Rising Nepal",
@@ -925,6 +925,20 @@
       "first_seen_at": "2026-11-29T07:20:29Z",
       "retained_excerpt": "Nearly 100 days on, Bhotekoshi flood survivors struggle for shelter, support The Rising Nepal",
       "archive_lookup_url": "https://web.archive.org/web/*/https://news.google.com/rss/articles/CBMiUEFVX3lxTE1QWEQzNFhQOUNTSk9MTkNub1pkS0hMM1Y3bUpMNEtLV1NfcWZqREg2ZW9UVkl5M2k1dGdfcEl6Y01qT0RuMnlWR04yU1BkU3dj?oc=5",
+      "content_retention": "Metadata and source-provided excerpt retained",
+      "rights_note": "Full text is not republished unless reuse permission or an open licence is documented."
+    },
+    {
+      "source": "Ekantipur",
+      "date": "2026-11-28",
+      "title": "Recommendation to Declare Those Missing in the Bhotekoshi Flood Dead - Ekantipur",
+      "summary": "Recommendation to Declare Those Missing in the Bhotekoshi Flood Dead Ekantipur",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORVF5Qm02Y1VIR0QyQkI3U2VtSE1SNjdzak5ORUUzRlotSDFfRm0wcUN1MnpqYVc2ckM3c09EeG1PTV84QVBORE9tQzJ3akVoZTZEaFI0WDZxMDJLOFRrQ1NwNHR1Y3RoX2JoWkFMallGTVB1clVwRTVpcWF2cDFRcFFuSjJBcjNEbjVyRWtkc0k5T24xd2d2YkVTYXNicTlIZnZDajlDaHFkRVc0MHpUcmluV0E5UmNLbnc?oc=5",
+      "kind": "News and reporting",
+      "record_id": "53d02cada3a0f5dd",
+      "first_seen_at": "2026-11-28T23:38:35Z",
+      "retained_excerpt": "Recommendation to Declare Those Missing in the Bhotekoshi Flood Dead Ekantipur",
+      "archive_lookup_url": "https://web.archive.org/web/*/https://news.google.com/rss/articles/CBMiugFBVV95cUxORVF5Qm02Y1VIR0QyQkI3U2VtSE1SNjdzak5ORUUzRlotSDFfRm0wcUN1MnpqYVc2ckM3c09EeG1PTV84QVBORE9tQzJ3akVoZTZEaFI0WDZxMDJLOFRrQ1NwNHR1Y3RoX2JoWkFMallGTVB1clVwRTVpcWF2cDFRcFFuSjJBcjNEbjVyRWtkc0k5T24xd2d2YkVTYXNicTlIZnZDajlDaHFkRVc0MHpUcmluV0E5UmNLbnc?oc=5",
       "content_retention": "Metadata and source-provided excerpt retained",
       "rights_note": "Full text is not republished unless reuse permission or an open licence is documented."
     },
@@ -953,6 +967,20 @@
       "first_seen_at": "2026-11-30T22:29:05Z",
       "retained_excerpt": "UAE pledges $25M for post-disaster recovery, bringing total Bhotekoshi flood aid to $35M radionepalonline.com",
       "archive_lookup_url": "https://web.archive.org/web/*/https://news.google.com/rss/articles/CBMiZEFVX3lxTE15WkFrbngzRUk3MWtiY1FHdTZ2YUdVbHRnZ2VxZDNzUTRIcFpLQ09oVXdJbGlGb2t3SEZpYU5uMy1NMDExYkZfdC1EanFCM0N4WTBCUktrVjdrRDBoUWoyQmc4MGw?oc=5",
+      "content_retention": "Metadata and source-provided excerpt retained",
+      "rights_note": "Full text is not republished unless reuse permission or an open licence is documented."
+    },
+    {
+      "source": "OnlineKhabar English News",
+      "date": "2026-11-27",
+      "title": "DNA matches offer hope to Rasuwa flood victims’ families, but body identification remains incomplete - OnlineKhabar English News",
+      "summary": "DNA matches offer hope to Rasuwa flood victims’ families, but body identification remains incomplete OnlineKhabar English News",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMklpU0tuMzlEZXJfVTlqajFVcnUzaTgtNE9GS1REZ1JTSkVBS2dLZENPTVFKRDdBQVRlTUhwclZUUGd3UWxacmlkai1KanJxV1VhMTNMcEpQbFJCWGhWVlJvcVByVkNzZF9Jb1FNNkJMQ2Y3elBoS3pERFJnNEx2QUlGMDhLYnVt?oc=5",
+      "kind": "News and reporting",
+      "record_id": "2b38d1d99852dd7f",
+      "first_seen_at": "2026-11-27T12:10:48Z",
+      "retained_excerpt": "DNA matches offer hope to Rasuwa flood victims’ families, but body identification remains incomplete OnlineKhabar English News",
+      "archive_lookup_url": "https://web.archive.org/web/*/https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMklpU0tuMzlEZXJfVTlqajFVcnUzaTgtNE9GS1REZ1JTSkVBS2dLZENPTVFKRDdBQVRlTUhwclZUUGd3UWxacmlkai1KanJxV1VhMTNMcEpQbFJCWGhWVlJvcVByVkNzZF9Jb1FNNkJMQ2Y3elBoS3pERFJnNEx2QUlGMDhLYnVt?oc=5",
       "content_retention": "Metadata and source-provided excerpt retained",
       "rights_note": "Full text is not republished unless reuse permission or an open licence is documented."
     },
@@ -1205,20 +1233,6 @@
       "first_seen_at": "2026-11-27T12:10:48Z",
       "retained_excerpt": "Govt to run damage mitigation projects in Bhotekoshi flood-affected areas myRepublica",
       "archive_lookup_url": "https://web.archive.org/web/*/https://news.google.com/rss/articles/CBMixwFBVV95cUxQVUZlbWs0UFRDRWhHQ2Yzb3lqY0dwSE5wVDdFVGFBa21xZU5Hai14SjNiM1NCX2dWSlg2UmtxVDVVQU9MWXdnWDNZWWdwOU5lZWJiVnJtX1o1bXFLQWlLQkhxblZWSWh0YXJnbENvZFRMcU5HSFQ3a0UtV1lrNUpjR3djMXd2bUxEQ3h3ZGc3NlJsVzl1TWRCLVFoaklyazFWTU1nWHF1SmlEQmo4YlJyMlRHbXE0bVhNb29SSGVkOENqUnRDUFdN?oc=5",
-      "content_retention": "Metadata and source-provided excerpt retained",
-      "rights_note": "Full text is not republished unless reuse permission or an open licence is documented."
-    },
-    {
-      "source": "Ratopati",
-      "date": "2026-11-25",
-      "title": "Private Sector Seeks Policy Facilitation for Hydropower Reconstruction After Bhote Koshi Flood - Ratopati",
-      "summary": "Private Sector Seeks Policy Facilitation for Hydropower Reconstruction After Bhote Koshi Flood Ratopati",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOTThBTVplUDUybDQxZkJ2RjRQelpubmtOV2FGR0FBSnp1V1JCUXVBM1FQd0k2WUlrZkt0M05YVVlEalp4ZEh0Q2VBX2ZUTmhmZElKZURJZFJNR0FVRnBXQUdiM3NzUDFyT1kyYVlpcUQ0cGN6dVRjYWl4WjJlSDRTd2Zqb2tWMG1sTkJnWXlVVE1hOG13elVROVA5am01djRJNHVLTVIyT0YySHJpM010aXluX3ZvY1lONTBOdERObUszUTVwcWYwMmt2RGM0bWhZSVlMcEpubXpRaHNrZndPOVRTS212SVNv?oc=5",
-      "kind": "News and reporting",
-      "record_id": "2e3a05d624977ffe",
-      "first_seen_at": "2026-11-25T08:27:10Z",
-      "retained_excerpt": "Private Sector Seeks Policy Facilitation for Hydropower Reconstruction After Bhote Koshi Flood Ratopati",
-      "archive_lookup_url": "https://web.archive.org/web/*/https://news.google.com/rss/articles/CBMi6AFBVV95cUxOTThBTVplUDUybDQxZkJ2RjRQelpubmtOV2FGR0FBSnp1V1JCUXVBM1FQd0k2WUlrZkt0M05YVVlEalp4ZEh0Q2VBX2ZUTmhmZElKZURJZFJNR0FVRnBXQUdiM3NzUDFyT1kyYVlpcUQ0cGN6dVRjYWl4WjJlSDRTd2Zqb2tWMG1sTkJnWXlVVE1hOG13elVROVA5am01djRJNHVLTVIyT0YySHJpM010aXluX3ZvY1lONTBOdERObUszUTVwcWYwMmt2RGM0bWhZSVlMcEpubXpRaHNrZndPOVRTS212SVNv?oc=5",
       "content_retention": "Metadata and source-provided excerpt retained",
       "rights_note": "Full text is not republished unless reuse permission or an open licence is documented."
     },
@@ -1869,20 +1883,6 @@
     {
       "source": "Ratopati",
       "date": "2026-11-08",
-      "title": "Bhote Koshi Flood Victims Lament Government Neglect 40 Days Later - Ratopati",
-      "summary": "Bhote Koshi Flood Victims Lament Government Neglect 40 Days Later Ratopati",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNUg1Y2w4NWhuOElYakh0ZDViaGd3V2VEeXJyOXQteE1iejdIdy1XQno3QlVkaTVIUk1ocU1zX3Y2M0RqM1VXSW5wVmhOSW5NQl9xazFWQlctSVpKRDE4ZFJvcHpkUndmUmZEenZIb0Vvdy1OWDN2RDQ0YVpnWVNZVGpyTnI2V1hjZzhTb2E1ZGVCam9RdEcyanlkSEdNX1RhNmptdy1yOG85aHk1TXlVVVNhM0kzeDVQUC14NlRObGZRUQ?oc=5",
-      "kind": "News and reporting",
-      "record_id": "ead0ab018856c3cb",
-      "first_seen_at": "2026-10-05T22:00:24Z",
-      "retained_excerpt": "Bhote Koshi Flood Victims Lament Government Neglect 40 Days Later Ratopati",
-      "archive_lookup_url": "https://web.archive.org/web/*/https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNUg1Y2w4NWhuOElYakh0ZDViaGd3V2VEeXJyOXQteE1iejdIdy1XQno3QlVkaTVIUk1ocU1zX3Y2M0RqM1VXSW5wVmhOSW5NQl9xazFWQlctSVpKRDE4ZFJvcHpkUndmUmZEenZIb0Vvdy1OWDN2RDQ0YVpnWVNZVGpyTnI2V1hjZzhTb2E1ZGVCam9RdEcyanlkSEdNX1RhNmptdy1yOG85aHk1TXlVVVNhM0kzeDVQUC14NlRObGZRUQ?oc=5",
-      "content_retention": "Metadata and source-provided excerpt retained",
-      "rights_note": "Full text is not republished unless reuse permission or an open licence is documented."
-    },
-    {
-      "source": "Ratopati",
-      "date": "2026-11-08",
       "title": "Ambulance Drivers Honored for Role in Managing Bhote Koshi Flood Victims' Bodies - Ratopati",
       "summary": "Ambulance Drivers Honored for Role in Managing Bhote Koshi Flood Victims' Bodies Ratopati",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUmtrVFc0NFcxQVdCNFh1UkV1TWQ4eWZha2VHT2ktY09wemE5a1pJMEQ5eEpWSUxBVkFfaGZmU0ZJdGd6dlgtWklZRHR0dGVDeUt4YmExREVJckhlQ3VxY0FOUUtfc01CVExXVlZyOVZFT0FQRDF5ZlhGdU5kd2hQZVo2aTVTUUNidFhUTm5uWFZvQTJGczdOQjZuNGdHMk5UZFJyRTdiQVhpSkR3a2RHQWVR?oc=5",
@@ -1933,6 +1933,20 @@
       "first_seen_at": "2026-11-12T23:35:35Z",
       "retained_excerpt": "Leo, deployed in Bhotekoshi flood rescue, named best police canine Hamro Patro",
       "archive_lookup_url": "https://web.archive.org/web/*/https://news.google.com/rss/articles/CBMixAFBVV95cUxOc0s4MkxOV181a2xzUG5ZRk4yMW5JQ2RRTnFEUkhzZVRhTUVlWU1rMnZKRGtzcmNzcVNrNnRSWEdNNUtTVUxySXhYbjBqal9nbmQ0SzVTb0ljVGNXQlJZajFKbXRYWmRKYjBiZkRCR1FQbVVxLUphV21fZElxR3BjVlF6bmN4U3RDWnoyM0E2bUp5d2NsTG5pbW1yQ0k0RThGeVpUZTd6Yi1qaVAwV3QzU21PVzN5RHU4SjdPdlUzc2ZXNktQ?oc=5",
+      "content_retention": "Metadata and source-provided excerpt retained",
+      "rights_note": "Full text is not republished unless reuse permission or an open licence is documented."
+    },
+    {
+      "source": "Ratopati",
+      "date": "2026-11-06",
+      "title": "Rupak Sapkota Discusses Bhote Koshi Flood, Nepal-China Relations - Ratopati",
+      "summary": "Rupak Sapkota Discusses Bhote Koshi Flood, Nepal-China Relations Ratopati",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9odDJ1OXRieS1QNUNlR1JyWnV1Wm8tV1NoSXI0QnR3eEpjenZyV0o0RDdUNGx5OFlOdEJYU21wckNway14ek54QmhlMi1KeHJqaTYtZkNn?oc=5",
+      "kind": "News and reporting",
+      "record_id": "867064fac3d4fbdf",
+      "first_seen_at": "2026-10-27T15:19:53Z",
+      "retained_excerpt": "Rupak Sapkota Discusses Bhote Koshi Flood, Nepal-China Relations Ratopati",
+      "archive_lookup_url": "https://web.archive.org/web/*/https://news.google.com/rss/articles/CBMiVkFVX3lxTE9odDJ1OXRieS1QNUNlR1JyWnV1Wm8tV1NoSXI0QnR3eEpjenZyV0o0RDdUNGx5OFlOdEJYU21wckNway14ek54QmhlMi1KeHJqaTYtZkNn?oc=5",
       "content_retention": "Metadata and source-provided excerpt retained",
       "rights_note": "Full text is not republished unless reuse permission or an open licence is documented."
     },
