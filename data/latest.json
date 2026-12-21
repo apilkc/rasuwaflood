@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-20T21:32:44Z",
+  "generated_at": "2026-12-21T05:32:35Z",
   "collection_method": "Automated metadata and source-provided excerpt discovery; inclusion is not verification. Full copyrighted article text is not republished.",
   "errors": [],
   "count": 60,
-  "total_archived": 1285,
+  "total_archived": 1286,
   "items": [
     {
       "source": "Ekantipur",
@@ -240,6 +240,20 @@
       "first_seen_at": "2026-12-17T12:57:18Z",
       "retained_excerpt": "While Searching for Animal Bones of Creatures Killed in the Bhotekoshi Flood, 15 Human Skeletons Found Ekantipur",
       "archive_lookup_url": "https://web.archive.org/web/*/https://news.google.com/rss/articles/CBMickFVX3lxTE9ka0VCcXhIaUZfdlQwTzl2WGhiNHNFMjIyb1NheFN1MndFNUlsb1luR0V5cnFpVTdrUGRJcGE2SnhlU3RuLVFWR2kyOFQ1bFVNNV9DSUxVckVidlhjSHJKX05iWG92LWsxMGhkb242bmZKQQ?oc=5",
+      "content_retention": "Metadata and source-provided excerpt retained",
+      "rights_note": "Full text is not republished unless reuse permission or an open licence is documented."
+    },
+    {
+      "source": "Ekantipur",
+      "date": "2026-12-16",
+      "title": "The Disaster Risk Reduction and Management Authority called a discussion to assess the situation following the Bhotekoshi flood. - Ekantipur",
+      "summary": "The Disaster Risk Reduction and Management Authority called a discussion to assess the situation following the Bhotekoshi flood. Ekantipur",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNU0ZPVWhiUWdtNnB3TzVMTE03S1l1R3pMVXBnSlRxZXV3dlpFdEdNUUw4SzkwajlNOUV0eGl4TTV5RzRkZzVqZlFETE1KbTgzLU1nWVhvTmlfV2tfajdyQlNwN1lva1JHX1JBWkdEb3RpaHhocXN0c2pDSW0xLXF6VUlLbGQ3X2VnS2FCM2c4cXdhcmxKcmlEMTBITlNZalJRWnRvV25NMlNVWXc5dU1TUHkyaEhwMmdFS3p6dnBjNTFpakluRVZhR090VTBiQUExSkxDbUpWQnVscVNuOFVha0NoWHFaVFJ4?oc=5",
+      "kind": "News and reporting",
+      "record_id": "33ae0971df648ff0",
+      "first_seen_at": "2026-12-16T17:09:43Z",
+      "retained_excerpt": "The Disaster Risk Reduction and Management Authority called a discussion to assess the situation following the Bhotekoshi flood. Ekantipur",
+      "archive_lookup_url": "https://web.archive.org/web/*/https://news.google.com/rss/articles/CBMi6AFBVV95cUxNU0ZPVWhiUWdtNnB3TzVMTE03S1l1R3pMVXBnSlRxZXV3dlpFdEdNUUw4SzkwajlNOUV0eGl4TTV5RzRkZzVqZlFETE1KbTgzLU1nWVhvTmlfV2tfajdyQlNwN1lva1JHX1JBWkdEb3RpaHhocXN0c2pDSW0xLXF6VUlLbGQ3X2VnS2FCM2c4cXdhcmxKcmlEMTBITlNZalJRWnRvV25NMlNVWXc5dU1TUHkyaEhwMmdFS3p6dnBjNTFpakluRVZhR090VTBiQUExSkxDbUpWQnVscVNuOFVha0NoWHFaVFJ4?oc=5",
       "content_retention": "Metadata and source-provided excerpt retained",
       "rights_note": "Full text is not republished unless reuse permission or an open licence is documented."
     },
@@ -496,20 +510,6 @@
       "rights_note": "Full text is not republished unless reuse permission or an open licence is documented."
     },
     {
-      "source": "Khabarhub",
-      "date": "2026-12-09",
-      "title": "Bhotekoshi flood: NDRRMA contacts 17 families following DNA identification - Khabarhub",
-      "summary": "Bhotekoshi flood: NDRRMA contacts 17 families following DNA identification Khabarhub",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9pLV9mM1ptcFZMYWpsd29JeUxuV3JhaGpSQjJKaVQyYW1kWGs3TlkzLXZ1em5fZnBfSEhhc1VBSFY1WlRKZXJ6cGx5XzRLYjR1RkVyU3pLb1M?oc=5",
-      "kind": "News and reporting",
-      "record_id": "0ad1c43f7d75be3c",
-      "first_seen_at": "2026-12-09T20:50:43Z",
-      "retained_excerpt": "Bhotekoshi flood: NDRRMA contacts 17 families following DNA identification Khabarhub",
-      "archive_lookup_url": "https://web.archive.org/web/*/https://news.google.com/rss/articles/CBMiWEFVX3lxTE9pLV9mM1ptcFZMYWpsd29JeUxuV3JhaGpSQjJKaVQyYW1kWGs3TlkzLXZ1em5fZnBfSEhhc1VBSFY1WlRKZXJ6cGx5XzRLYjR1RkVyU3pLb1M?oc=5",
-      "content_retention": "Metadata and source-provided excerpt retained",
-      "rights_note": "Full text is not republished unless reuse permission or an open licence is documented."
-    },
-    {
       "source": "Ratopati",
       "date": "2026-12-09",
       "title": "17 More Bodies Identified Via DNA After Rasuwa-Bhotekoshi Flood - Ratopati",
@@ -520,6 +520,20 @@
       "first_seen_at": "2026-12-09T20:50:43Z",
       "retained_excerpt": "17 More Bodies Identified Via DNA After Rasuwa-Bhotekoshi Flood Ratopati",
       "archive_lookup_url": "https://web.archive.org/web/*/https://news.google.com/rss/articles/CBMivgFBVV95cUxNZXVkZDQzeEF2MTJtbWg1WHpTTFRSWDRzeDgwZllqeUN0a190a3NsemkwY3RqZEplcFI0UjlyLXo1UVhCbm1OUFlJd2F3OXFWRGZHWHhuS2lxVTVlRlhFRVpWaEFSQkxPUzVRSFRJRmNrcjdSbWV6aE0zbDlUQWlrck10Z1p4QlZJak9UcXVNY1ZZdWZRWnJpd2ZueHZSRjlkbmVnNEtmYmpPQ1hFZkJHRFN1eUwtaUpvVmJfOTBn?oc=5",
+      "content_retention": "Metadata and source-provided excerpt retained",
+      "rights_note": "Full text is not republished unless reuse permission or an open licence is documented."
+    },
+    {
+      "source": "Khabarhub",
+      "date": "2026-12-09",
+      "title": "Bhotekoshi flood: NDRRMA contacts 17 families following DNA identification - Khabarhub",
+      "summary": "Bhotekoshi flood: NDRRMA contacts 17 families following DNA identification Khabarhub",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9pLV9mM1ptcFZMYWpsd29JeUxuV3JhaGpSQjJKaVQyYW1kWGs3TlkzLXZ1em5fZnBfSEhhc1VBSFY1WlRKZXJ6cGx5XzRLYjR1RkVyU3pLb1M?oc=5",
+      "kind": "News and reporting",
+      "record_id": "0ad1c43f7d75be3c",
+      "first_seen_at": "2026-12-09T20:50:43Z",
+      "retained_excerpt": "Bhotekoshi flood: NDRRMA contacts 17 families following DNA identification Khabarhub",
+      "archive_lookup_url": "https://web.archive.org/web/*/https://news.google.com/rss/articles/CBMiWEFVX3lxTE9pLV9mM1ptcFZMYWpsd29JeUxuV3JhaGpSQjJKaVQyYW1kWGs3TlkzLXZ1em5fZnBfSEhhc1VBSFY1WlRKZXJ6cGx5XzRLYjR1RkVyU3pLb1M?oc=5",
       "content_retention": "Metadata and source-provided excerpt retained",
       "rights_note": "Full text is not republished unless reuse permission or an open licence is documented."
     },
@@ -562,20 +576,6 @@
       "first_seen_at": "2026-12-08T04:20:17Z",
       "retained_excerpt": "Displaced by Bhote Koshi Flood, Father Seeks Insurance for Missing Son Ratopati",
       "archive_lookup_url": "https://web.archive.org/web/*/https://news.google.com/rss/articles/CBMi9wFBVV95cUxNUjJ4VlBKQXBsTUdNcWtheTBvU0YyNHpxOGg4WjgyUWkzUmR5U2Uxa1UyakZuUVJ2eUtJUVZJeXFITUJRNlJCZURucEQ1bWZ2dG4yWWNaNW5MZ3o4UEUzZTgxWlNUQzQ2Y0xXZENnMGdreTBoU0Z6WHBHN0tNelZCQjdyb055M3EyYjBzSk0yYXY3dHJMOFIyeHF4U25BcVI0T2Q5SHBaUTFlRk1iLUFGdHJZdTNwMTM1bS0zc0xJeUVnYm5ONktFb25IRURUMUtHbWlWci1xaS1hWDliSUYyeXkzTEN4OE5zRG1nOC1Nck1mbzRncGZR?oc=5",
-      "content_retention": "Metadata and source-provided excerpt retained",
-      "rights_note": "Full text is not republished unless reuse permission or an open licence is documented."
-    },
-    {
-      "source": "The Rising Nepal",
-      "date": "2026-12-07",
-      "title": "Rasuwa records 1,538 persons missing in Bhotekoshi flood - The Rising Nepal",
-      "summary": "Rasuwa records 1,538 persons missing in Bhotekoshi flood The Rising Nepal",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1DVFRpOEJhamtZdHhfcG9zQ2dONWdPRFpOaFBodVFFU1p0VHpVMTFoQ25DWUk3NlZhN1c3UHdBdmdhR1JPNTAzZ1RjaEd0TndR?oc=5",
-      "kind": "News and reporting",
-      "record_id": "691f7dc5f9dc5698",
-      "first_seen_at": "2026-12-08T04:20:17Z",
-      "retained_excerpt": "Rasuwa records 1,538 persons missing in Bhotekoshi flood The Rising Nepal",
-      "archive_lookup_url": "https://web.archive.org/web/*/https://news.google.com/rss/articles/CBMiUEFVX3lxTE1DVFRpOEJhamtZdHhfcG9zQ2dONWdPRFpOaFBodVFFU1p0VHpVMTFoQ25DWUk3NlZhN1c3UHdBdmdhR1JPNTAzZ1RjaEd0TndR?oc=5",
       "content_retention": "Metadata and source-provided excerpt retained",
       "rights_note": "Full text is not republished unless reuse permission or an open licence is documented."
     },
@@ -650,6 +650,20 @@
       "rights_note": "Full text is not republished unless reuse permission or an open licence is documented."
     },
     {
+      "source": "The Rising Nepal",
+      "date": "2026-12-06",
+      "title": "Rasuwa records 1,538 persons missing in Bhotekoshi flood - The Rising Nepal",
+      "summary": "Rasuwa records 1,538 persons missing in Bhotekoshi flood The Rising Nepal",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1DVFRpOEJhamtZdHhfcG9zQ2dONWdPRFpOaFBodVFFU1p0VHpVMTFoQ25DWUk3NlZhN1c3UHdBdmdhR1JPNTAzZ1RjaEd0TndR?oc=5",
+      "kind": "News and reporting",
+      "record_id": "691f7dc5f9dc5698",
+      "first_seen_at": "2026-12-08T04:20:17Z",
+      "retained_excerpt": "Rasuwa records 1,538 persons missing in Bhotekoshi flood The Rising Nepal",
+      "archive_lookup_url": "https://web.archive.org/web/*/https://news.google.com/rss/articles/CBMiUEFVX3lxTE1DVFRpOEJhamtZdHhfcG9zQ2dONWdPRFpOaFBodVFFU1p0VHpVMTFoQ25DWUk3NlZhN1c3UHdBdmdhR1JPNTAzZ1RjaEd0TndR?oc=5",
+      "content_retention": "Metadata and source-provided excerpt retained",
+      "rights_note": "Full text is not republished unless reuse permission or an open licence is documented."
+    },
+    {
       "source": "Telegraph India",
       "date": "2026-12-06",
       "title": "Nepal Bhotekoshi flood aftermath: Families receive remains of 13 victims following DNA tests - Telegraph India",
@@ -674,20 +688,6 @@
       "first_seen_at": "2026-12-07T02:31:26Z",
       "retained_excerpt": "DNA Reports Delay Identification of Bhote Koshi Flood Victims Ratopati",
       "archive_lookup_url": "https://web.archive.org/web/*/https://news.google.com/rss/articles/CBMizgFBVV95cUxPbmRMckRIYWhuVk1rNXVXSVJrSUFDblJzcjFLZl9BUDllZ2RHZTE1MkQzUnRBWm5jSFVxSVRBOWpWUGNDd2h2bmRqcnFLV2prSEFUV0tMRDBXZFlfYVFmcW1TVXg2TkNIeU1sZDMydDBMdWRDSmpXSU1UT3ZTSWxyNlR6V083amVYRXNvd0w5Vk00dUwyM0s5SUVqXzFLZUJ0cDZVaTFOUTFfOG9LQWNFb0NpWWZGbll1MUZZbmN1bW9BWUtBUjd6VEhtNFItUQ?oc=5",
-      "content_retention": "Metadata and source-provided excerpt retained",
-      "rights_note": "Full text is not republished unless reuse permission or an open licence is documented."
-    },
-    {
-      "source": "Ratopati",
-      "date": "2026-12-04",
-      "title": "Lawmakers Urge Government for Sustainable Management of BhoteKoshi Flood Displaced Citizens and Climate Justice - Ratopati",
-      "summary": "Lawmakers Urge Government for Sustainable Management of BhoteKoshi Flood Displaced Citizens and Climate Justice Ratopati",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUEdLbGU4czdFd2h3N2dZV0w2aG5ZeC14MFhXN1Bmd0E5Y25kUFVDUFVhdXN3VS1tUTREUDE3ZkRoWDI3QVJ0U0FHTDFjMmdVVFhIbFZfdVl3RDdkYldtRXpaMGlNb0JCVnJjdE5kUk8tSl9HUG1ZN0ZKR3lsbGVKbEJna1NuNDZHUHA5c1BlLUlxeVM0bFZxWUJZdVNkSHpzMlF5QjZGS0NVbDVob3JOelpyRFVYVE1keTRLWTR1aTY1X3JoYWMwVTZsdnhYSFFXc1VtcGJn?oc=5",
-      "kind": "News and reporting",
-      "record_id": "43d5675e7fccc422",
-      "first_seen_at": "2026-12-17T12:57:18Z",
-      "retained_excerpt": "Lawmakers Urge Government for Sustainable Management of BhoteKoshi Flood Displaced Citizens and Climate Justice Ratopati",
-      "archive_lookup_url": "https://web.archive.org/web/*/https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUEdLbGU4czdFd2h3N2dZV0w2aG5ZeC14MFhXN1Bmd0E5Y25kUFVDUFVhdXN3VS1tUTREUDE3ZkRoWDI3QVJ0U0FHTDFjMmdVVFhIbFZfdVl3RDdkYldtRXpaMGlNb0JCVnJjdE5kUk8tSl9HUG1ZN0ZKR3lsbGVKbEJna1NuNDZHUHA5c1BlLUlxeVM0bFZxWUJZdVNkSHpzMlF5QjZGS0NVbDVob3JOelpyRFVYVE1keTRLWTR1aTY1X3JoYWMwVTZsdnhYSFFXc1VtcGJn?oc=5",
       "content_retention": "Metadata and source-provided excerpt retained",
       "rights_note": "Full text is not republished unless reuse permission or an open licence is documented."
     },
@@ -818,6 +818,20 @@
       "rights_note": "Full text is not republished unless reuse permission or an open licence is documented."
     },
     {
+      "source": "Ratopati",
+      "date": "2026-12-02",
+      "title": "Minister Pun Provides Update on BhoteKoshi Flood - Ratopati",
+      "summary": "Minister Pun Provides Update on BhoteKoshi Flood Ratopati",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1zY2VLeG1yVkQwdjNYbjFIQUlpV1BoUW1NWXhXVUFlSm1ET085eXFGRHk1SGdyRXV4ekRyMTZzenE0Qmk1TlVIbElrSFVyakRBdks5cjln?oc=5",
+      "kind": "News and reporting",
+      "record_id": "bb863a98e6b7c2bc",
+      "first_seen_at": "2026-12-21T05:32:35Z",
+      "retained_excerpt": "Minister Pun Provides Update on BhoteKoshi Flood Ratopati",
+      "archive_lookup_url": "https://web.archive.org/web/*/https://news.google.com/rss/articles/CBMiVkFVX3lxTE1zY2VLeG1yVkQwdjNYbjFIQUlpV1BoUW1NWXhXVUFlSm1ET085eXFGRHk1SGdyRXV4ekRyMTZzenE0Qmk1TlVIbElrSFVyakRBdks5cjln?oc=5",
+      "content_retention": "Metadata and source-provided excerpt retained",
+      "rights_note": "Full text is not republished unless reuse permission or an open licence is documented."
+    },
+    {
       "source": "ReliefWeb",
       "date": "2026-12-02",
       "title": "Rasuwa Flood Response 2026 - Three month progress report (Program data as of 20 November 2026) - Nepal - ReliefWeb",
@@ -828,20 +842,6 @@
       "first_seen_at": "2026-12-02T15:05:02Z",
       "retained_excerpt": "Rasuwa Flood Response 2026 - Three month progress report (Program data as of 20 November 2026) - Nepal ReliefWeb",
       "archive_lookup_url": "https://web.archive.org/web/*/https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbWkteWFNWjZsWmNXT1BpcjBjbF9DX0p6OWRISjJGRThWdHQxQkJCT2VGaUQyblRMYWtzM0ZyODl2RXJ2M19OUzdEUlFWUWpDN09Ma2JuY1FyVFNtZ1VsT05JMnJZb21wVnNOOF9UckRMblloQlVuM21iSGJ3bWNaSzVnQ05ydGRYX285bEIwRU0yUTY5bjBGUy1sbElaSDczR0ZMU0d2TWhNVm5qcEVWY3hFRVhIM2hHaUxV?oc=5",
-      "content_retention": "Metadata and source-provided excerpt retained",
-      "rights_note": "Full text is not republished unless reuse permission or an open licence is documented."
-    },
-    {
-      "source": "Ekantipur",
-      "date": "2026-12-02",
-      "title": "Thaha Municipality requests Rs 4 million in relief for families of those missing in the Bhotekoshi flood - Ekantipur",
-      "summary": "Thaha Municipality requests Rs 4 million in relief for families of those missing in the Bhotekoshi flood Ekantipur",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNUDZhOVpYcy1wT0Nyd0lKU093UDBSTW5LMzBNNmxmWnUtNDdaLUZ0LUhUNVJ0RnJRSm9FR3JmOHpXXzlvdEFqSG9BU1pJcXZYaGt2b0pnSC1RaFNvcEp0X2h6bTFEMFNubWkyd0JGbUpSZlRZZmdQeDlYR01IY25MY1BOa0Y2dmhkcmM1d0hVVzBiYmpPdndmQk52NUI5Qm9MNmVudHBFM240WlN5YTZhMzBpckxaOFl2Q0lqZmpVNTMtZ29LMnVqTUV6Mk1tNWFURE9EYmhKanFuM1dKX01JRUtJQXBLN1BSNnBrVUExQmF0aG9YelhTak1R?oc=5",
-      "kind": "News and reporting",
-      "record_id": "d22a25af963dbbe5",
-      "first_seen_at": "2026-12-16T05:55:07Z",
-      "retained_excerpt": "Thaha Municipality requests Rs 4 million in relief for families of those missing in the Bhotekoshi flood Ekantipur",
-      "archive_lookup_url": "https://web.archive.org/web/*/https://news.google.com/rss/articles/CBMi-gFBVV95cUxNUDZhOVpYcy1wT0Nyd0lKU093UDBSTW5LMzBNNmxmWnUtNDdaLUZ0LUhUNVJ0RnJRSm9FR3JmOHpXXzlvdEFqSG9BU1pJcXZYaGt2b0pnSC1RaFNvcEp0X2h6bTFEMFNubWkyd0JGbUpSZlRZZmdQeDlYR01IY25MY1BOa0Y2dmhkcmM1d0hVVzBiYmpPdndmQk52NUI5Qm9MNmVudHBFM240WlN5YTZhMzBpckxaOFl2Q0lqZmpVNTMtZ29LMnVqTUV6Mk1tNWFURE9EYmhKanFuM1dKX01JRUtJQXBLN1BSNnBrVUExQmF0aG9YelhTak1R?oc=5",
       "content_retention": "Metadata and source-provided excerpt retained",
       "rights_note": "Full text is not republished unless reuse permission or an open licence is documented."
     }
