@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:42:06Z",
+  "generated_at": "2026-12-23T20:39:05Z",
   "collection_method": "Automated metadata and source-provided excerpt discovery; inclusion is not verification. Full copyrighted article text is not republished.",
   "errors": [],
   "count": 60,
@@ -114,20 +114,6 @@
       "first_seen_at": "2026-12-22T16:42:49Z",
       "retained_excerpt": "Are the Bhotekoshi flood victims staying in tents out of a desire for relief? Ekantipur",
       "archive_lookup_url": "https://web.archive.org/web/*/https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcld5T2N0d2YxR0RTRl8tNTVpRTNMazRrRGYwa1hmajA0OU5JLTlTVnVvQXZqeldEOV9HckR4bXlGRUhRd3ZYMGJRSFN1cnBJQUpBNERHN2kyNEJaeDNwcnYxeGhhUFhFcXNJOVd4OU1xby1OdXNxSjFHbTBzYnlaYi0zdGs2RHh4YVFGYmpRQWExRnAyam5NVlVkMWJNZ1BRcWhCWHZPQjBLcUVzVnY3NG9GTHN6ZldGbS1JZVlBX3Zidw?oc=5",
-      "content_retention": "Metadata and source-provided excerpt retained",
-      "rights_note": "Full text is not republished unless reuse permission or an open licence is documented."
-    },
-    {
-      "source": "Setopati",
-      "date": "2026-12-22",
-      "title": "Bhotekoshi flood victims to be relocated from tents to safer accommodation - Setopati",
-      "summary": "Bhotekoshi flood victims to be relocated from tents to safer accommodation Setopati",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBld2U2MUlXY1BXUXlEeFlPVFo4dFZ3QU5jcXR3RU04Mmg4TFN0eGVnQWhjaUtKaFNmTU9NeW9wbjVkdHVJNURGemdOdGRpUQ?oc=5",
-      "kind": "News and reporting",
-      "record_id": "f309b99d790082cb",
-      "first_seen_at": "2026-12-22T16:42:49Z",
-      "retained_excerpt": "Bhotekoshi flood victims to be relocated from tents to safer accommodation Setopati",
-      "archive_lookup_url": "https://web.archive.org/web/*/https://news.google.com/rss/articles/CBMiTkFVX3lxTFBld2U2MUlXY1BXUXlEeFlPVFo4dFZ3QU5jcXR3RU04Mmg4TFN0eGVnQWhjaUtKaFNmTU9NeW9wbjVkdHVJNURGemdOdGRpUQ?oc=5",
       "content_retention": "Metadata and source-provided excerpt retained",
       "rights_note": "Full text is not republished unless reuse permission or an open licence is documented."
     },
@@ -566,20 +552,6 @@
       "rights_note": "Full text is not republished unless reuse permission or an open licence is documented."
     },
     {
-      "source": "Ekantipur",
-      "date": "2026-12-10",
-      "title": "A Bailey bridge on the Trishuli River 106 days after the Bhotekoshi flood - Ekantipur",
-      "summary": "A Bailey bridge on the Trishuli River 106 days after the Bhotekoshi flood Ekantipur",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQ0dRb2FnYVR0LU5QOUlUeTBOOHU1R2R4UmN2VEE4dV9Qc2pTNFd6cDhxRUF2ZVZRX2R1alVydVAwbVowTGozdVVNZ0VoOXRsRUx1dklYRXcxSi15bGNDbV9JX18wNDlIeWZUanZ1RG80Wk5mOUVaRHFqTTdxS1lIRWdPTjlZbEdzWVV5Ulh5X0hCVjYwR0FiUF80czM1UVp4T1o5WndoT1dZQ21WZHF1T2t5ampGdw?oc=5",
-      "kind": "News and reporting",
-      "record_id": "13c378d62844705e",
-      "first_seen_at": "2026-12-11T05:49:24Z",
-      "retained_excerpt": "A Bailey bridge on the Trishuli River 106 days after the Bhotekoshi flood Ekantipur",
-      "archive_lookup_url": "https://web.archive.org/web/*/https://news.google.com/rss/articles/CBMitgFBVV95cUxPQ0dRb2FnYVR0LU5QOUlUeTBOOHU1R2R4UmN2VEE4dV9Qc2pTNFd6cDhxRUF2ZVZRX2R1alVydVAwbVowTGozdVVNZ0VoOXRsRUx1dklYRXcxSi15bGNDbV9JX18wNDlIeWZUanZ1RG80Wk5mOUVaRHFqTTdxS1lIRWdPTjlZbEdzWVV5Ulh5X0hCVjYwR0FiUF80czM1UVp4T1o5WndoT1dZQ21WZHF1T2t5ampGdw?oc=5",
-      "content_retention": "Metadata and source-provided excerpt retained",
-      "rights_note": "Full text is not republished unless reuse permission or an open licence is documented."
-    },
-    {
       "source": "Khabarhub",
       "date": "2026-12-09",
       "title": "Bhotekoshi flood: NDRRMA contacts 17 families following DNA identification - Khabarhub",
@@ -590,6 +562,34 @@
       "first_seen_at": "2026-12-09T20:50:43Z",
       "retained_excerpt": "Bhotekoshi flood: NDRRMA contacts 17 families following DNA identification Khabarhub",
       "archive_lookup_url": "https://web.archive.org/web/*/https://news.google.com/rss/articles/CBMiWEFVX3lxTE9pLV9mM1ptcFZMYWpsd29JeUxuV3JhaGpSQjJKaVQyYW1kWGs3TlkzLXZ1em5fZnBfSEhhc1VBSFY1WlRKZXJ6cGx5XzRLYjR1RkVyU3pLb1M?oc=5",
+      "content_retention": "Metadata and source-provided excerpt retained",
+      "rights_note": "Full text is not republished unless reuse permission or an open licence is documented."
+    },
+    {
+      "source": "Ratopati",
+      "date": "2026-12-09",
+      "title": "17 More Bodies Identified Via DNA After Rasuwa-Bhotekoshi Flood - Ratopati",
+      "summary": "17 More Bodies Identified Via DNA After Rasuwa-Bhotekoshi Flood Ratopati",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZXVkZDQzeEF2MTJtbWg1WHpTTFRSWDRzeDgwZllqeUN0a190a3NsemkwY3RqZEplcFI0UjlyLXo1UVhCbm1OUFlJd2F3OXFWRGZHWHhuS2lxVTVlRlhFRVpWaEFSQkxPUzVRSFRJRmNrcjdSbWV6aE0zbDlUQWlrck10Z1p4QlZJak9UcXVNY1ZZdWZRWnJpd2ZueHZSRjlkbmVnNEtmYmpPQ1hFZkJHRFN1eUwtaUpvVmJfOTBn?oc=5",
+      "kind": "News and reporting",
+      "record_id": "167814ea016c88b7",
+      "first_seen_at": "2026-12-09T20:50:43Z",
+      "retained_excerpt": "17 More Bodies Identified Via DNA After Rasuwa-Bhotekoshi Flood Ratopati",
+      "archive_lookup_url": "https://web.archive.org/web/*/https://news.google.com/rss/articles/CBMivgFBVV95cUxNZXVkZDQzeEF2MTJtbWg1WHpTTFRSWDRzeDgwZllqeUN0a190a3NsemkwY3RqZEplcFI0UjlyLXo1UVhCbm1OUFlJd2F3OXFWRGZHWHhuS2lxVTVlRlhFRVpWaEFSQkxPUzVRSFRJRmNrcjdSbWV6aE0zbDlUQWlrck10Z1p4QlZJak9UcXVNY1ZZdWZRWnJpd2ZueHZSRjlkbmVnNEtmYmpPQ1hFZkJHRFN1eUwtaUpvVmJfOTBn?oc=5",
+      "content_retention": "Metadata and source-provided excerpt retained",
+      "rights_note": "Full text is not republished unless reuse permission or an open licence is documented."
+    },
+    {
+      "source": "Ekantipur",
+      "date": "2026-12-09",
+      "title": "A Bailey bridge on the Trishuli River 106 days after the Bhotekoshi flood - Ekantipur",
+      "summary": "A Bailey bridge on the Trishuli River 106 days after the Bhotekoshi flood Ekantipur",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQ0dRb2FnYVR0LU5QOUlUeTBOOHU1R2R4UmN2VEE4dV9Qc2pTNFd6cDhxRUF2ZVZRX2R1alVydVAwbVowTGozdVVNZ0VoOXRsRUx1dklYRXcxSi15bGNDbV9JX18wNDlIeWZUanZ1RG80Wk5mOUVaRHFqTTdxS1lIRWdPTjlZbEdzWVV5Ulh5X0hCVjYwR0FiUF80czM1UVp4T1o5WndoT1dZQ21WZHF1T2t5ampGdw?oc=5",
+      "kind": "News and reporting",
+      "record_id": "13c378d62844705e",
+      "first_seen_at": "2026-12-11T05:49:24Z",
+      "retained_excerpt": "A Bailey bridge on the Trishuli River 106 days after the Bhotekoshi flood Ekantipur",
+      "archive_lookup_url": "https://web.archive.org/web/*/https://news.google.com/rss/articles/CBMitgFBVV95cUxPQ0dRb2FnYVR0LU5QOUlUeTBOOHU1R2R4UmN2VEE4dV9Qc2pTNFd6cDhxRUF2ZVZRX2R1alVydVAwbVowTGozdVVNZ0VoOXRsRUx1dklYRXcxSi15bGNDbV9JX18wNDlIeWZUanZ1RG80Wk5mOUVaRHFqTTdxS1lIRWdPTjlZbEdzWVV5Ulh5X0hCVjYwR0FiUF80czM1UVp4T1o5WndoT1dZQ21WZHF1T2t5ampGdw?oc=5",
       "content_retention": "Metadata and source-provided excerpt retained",
       "rights_note": "Full text is not republished unless reuse permission or an open licence is documented."
     },
